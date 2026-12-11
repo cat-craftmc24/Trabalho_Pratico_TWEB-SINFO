@@ -179,4 +179,18 @@ div{
 }
 .about-text p {
     color: gray;
+    line-height: 1.6 rem;
+    margin-bottom: 20px;
+}
+.about-text button {
+    background-color: #9b7653;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.about-image {
+    background-image: url(imagens/imagem_AboutUs.png);
+    width: 50%;
 }
