@@ -76,6 +76,7 @@ header{
 }
 
 #section1-stats {
+    color: black;
     max-width: 64rem;
     display:grid;
 }
