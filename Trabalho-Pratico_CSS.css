@@ -103,3 +103,80 @@ header{
 div{
     display: block;
 }
+
+#section3
+
+.event {
+    text-align: center;
+    padding: 30px;
+}
+.event h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.event p {
+    color: gray;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+.cartao {
+    height: 170px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+.Speakers {
+    background-image: url(imagens/imagem_3-section_Speakers.png);
+}
+.Panels {
+    background-image: url(imagens/imagem_3-section_Panels.png);
+}
+.Networking {
+    background-image: url(imagens/imagem_3-section_Networking.png);
+}
+.Workshops {
+    background-image: url(imagens/imagem_3-section_Workshops.png);
+}
+.Company Presentations {
+    background-image: url(imagens/imagem_3-section_Company-Presentations.png);
+}
+.Giveaways {
+    background-image: url(imagens/imagem_3-section_Giveaways.png);
+}
+
+#section4
+
+.about-us {
+    padding: 40px;
+}
+.about-us h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.about-text {
+    width: 50%;
+    text-align: left;
+}
+.about-text p {
+    color: gray;
+}
