@@ -3,6 +3,8 @@
 
 
 body{
+    /* display: flex; */
+    /* flex-direction: column; */
     font-family: Montserrat, sans-serif;
     font-style: normal;
     overflow-x: hidden;
@@ -30,6 +32,12 @@ header{
     padding: 1rem;
     margin-left: auto;
     margin-right: auto;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    /* flex: 1 1 0%; */
 }
 
 #section1 {
@@ -133,6 +141,8 @@ header{
 }
 
 #section1-stats article{
+    size: 100%;
+    gap: 0.5rem;
     background-color: white;
     padding: 1.5rem;
     border-radius: 0.5rem;
@@ -209,13 +219,19 @@ header{
     border: 1px solid blue;
 }
 
+#speakers-container article img {
+    width: 150px;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
 div{
     display: block;
 }
-<<<<<<< HEAD
+/* <<<<<<< HEAD
 =======
 
-#section3
+#section3 */
 
 .event {
     text-align: center;
@@ -385,4 +401,4 @@ div{
         margin: 0 auto;
     }
 }
->>>>>>> ed1ea906327ce03f013a2676775058e449bb1ef0
+/* >>>>>>> ed1ea906327ce03f013a2676775058e449bb1ef0 */
