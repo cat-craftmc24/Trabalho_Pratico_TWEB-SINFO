@@ -272,20 +272,25 @@ div{
     display: flex;
     flex-direction: column;
     align-items: start;
+    background-color: rgb(243, 245, 252);
 }
-    
-
-
 .about-us {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
     padding: 40px;
+    border-radius: 10px;
 }
-.about-us h1 {
+#section4 h1 {
+    width: 50%;
     text-align: center;
+    color: black;
     font-size: 36px;
-    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
 }
 .about-content {
     display: flex;
+    flex-direction: row-reverse;
     align-items: center;
     justify-content: space-between;
     gap: 30px;
@@ -294,23 +299,16 @@ div{
     color: rgb(92, 91, 91);
     text-align: left;
     width: 50%;
-    font-weight:300;
-    font-family: sans-serif, light;
+    font-family: Arial, light;
+    padding: 22px;
+    font-size: 20px;
+    line-height: 1.5rem;
+    margin:0 0 0.2rem;
 }
 #section4 p span{
     color:black;
-    line-height: 1.6 rem;
     font-weight: bold;
-    font-family: Poppins, sans-serif;
-}
-/*.about-text {
-    width: 50%;
-    text-align: left;
-}
-.about-text p {
-    color: gray;
-    line-height: 1.6 rem;
-    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
 }
 .about-text button {
     background-color: #9b7653;
@@ -320,10 +318,7 @@ div{
     border-radius: 8px;
     cursor: pointer;
 }*/
-.about-image {
-    background-image: url(imagens/imagem_AboutUs.png);
-    width: 50%;
-}
+
 
 @media (min-width: 768px) {
     .about-content {
