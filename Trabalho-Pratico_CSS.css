@@ -1,5 +1,16 @@
 
+#logo{
+    align-items: center;
+    display: flex;
+    color: inherit;
+    text-decoration: inherit;
+}
 
+#logo img{
+    color: transparent;
+    height: 1.75rem;
+    width: auto;
+}
 
 
 body{
@@ -496,6 +507,9 @@ div{
 }
 
 @media (min-width: 768px) {
+    #logo img{
+        height: 2rem;
+    }
     .about-content {
         flex-direction: column;
     }
@@ -519,20 +533,10 @@ div{
     }
 }
 
-/* @media (min-width: 428px) {
-    .cartoes {
-        grid-template-columns: 1fr;
-    }
-    #section1-stats {
-        grid-template-columns: repeat(1, 1fr);
-        gap: 1rem;
-    }
-    #section1-stats article {
-        padding: 1rem;
-    }
-} */
-
 @media (min-width: 1024px) {
+    #logo img{
+        height: 2.5rem;
+    }
     .cartoes {
         grid-template-columns: repeat(3, 1fr);
     }
