@@ -490,16 +490,15 @@ div{
 }
 .about-us {
     width: 50%;
-    height: 100%;
+    height: 400px;
     object-fit: cover;
-    padding: 40px;
+    padding: 0;
     border-radius: 10px;
 }
 .about-content {
     display: flex;
-    flex-direction: row-reverse;
+    flex-direction: row;
     align-items: center;
-    justify-content: space-between;
     gap: 30px;
 }
 #section4 p {
@@ -524,7 +523,13 @@ div{
     border: none;
     border-radius: 8px;
     cursor: pointer;
-}*/
+}
+#seection5{
+
+}
+#section6{
+
+}
 
 
 @media (min-width: 768px) {
