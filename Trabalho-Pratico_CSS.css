@@ -107,6 +107,7 @@ div{
 #section3 {
     text-align: center;
     padding: 30px;
+    padding-bottom: 64px;
 }
 #section3 h1 {
     font-size: 36px;
@@ -115,7 +116,7 @@ div{
 #section3 p {
     color: gray;
     font-size: 18px;
-    margin-bottom: 35px;
+    padding: 64px;
 }
 #section3 p .destaque {
     color: #333;
@@ -159,41 +160,73 @@ div{
     background-image: url(imagens/imagem_3-section_Giveaways.png);
 }
 
-#section4
-
-.about-us {
-    padding: 40px;
+#section4 {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-top: 96px;
+    margin: 0%;
+    background-color: #eaf2f8;
+    zoom: 1.08;
 }
-.about-us h1 {
+#section4 h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+    font-weight: 700px;
+    font-style: normal;
+    color: #111827;
     text-align: center;
-    font-size: 36px;
     margin-bottom: 30px;
 }
 .about-content {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
-    justify-content: space-between;
-    gap: 30px;
+    gap: 48px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
 }
 .about-text {
-    width: 50%;
+    transform: rotateY('-15px');
+    max-width: 580px;
     text-align: left;
 }
 .about-text p {
-    color: gray;
-    line-height: 1.6 rem;
+    color: #374151;
+    line-height: 1.6rem;
+    font-size: 18px;
     margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+
 }
-.about-text button {
-    background-color: #9b7653;
+.about-image{
+    width: 100%;
+    max-width: 520px;
+    justify-self: end;
+}
+.about-image img {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.about-text strong{
+    font-weight: 700;
+    color: #000032;
+}
+.about-text a {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #000032;
     color: white;
-    padding: 12px 25px;
-    border: none;
+    font: 600 16px 'Montserrat', sans-serif;
+    text-decoration: none;
     border-radius: 8px;
-    cursor: pointer;
-}
-.about-image {
-    background-image: url(imagens/imagem_AboutUs.png);
-    width: 50%;
 }
 
