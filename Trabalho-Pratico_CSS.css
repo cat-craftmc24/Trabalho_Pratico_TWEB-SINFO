@@ -3,6 +3,8 @@
 
 
 body{
+    /* display: flex; */
+    /* flex-direction: column; */
     font-family: Montserrat, sans-serif;
     font-style: normal;
     overflow-x: hidden;
@@ -30,6 +32,12 @@ header{
     padding: 1rem;
     margin-left: auto;
     margin-right: auto;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    /* flex: 1 1 0%; */
 }
 
 #section1 {
@@ -133,6 +141,8 @@ header{
 }
 
 #section1-stats article{
+    size: 100%;
+    gap: 0.5rem;
     background-color: white;
     padding: 1.5rem;
     border-radius: 0.5rem;
@@ -141,16 +151,32 @@ header{
 }
 
 #section2 {
+    background-color: #f9fafb;
     display: block;
+    padding: 4rem 1rem;
+    text-align: center;
     unicode-bidi: isolate;
     color: black;
     /* padding-top: 2.5rem;
     padding-bottom: 2.5rem; */
     width: 100%;
-    :after, :before{
+    /* :after, :before{
         box-sizing: border-box;
         border: 0 solid #e5e7eb;
-    }
+    } */
+}
+
+#section2 h1 {
+    margin: 0;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 700;
+}
+
+#section2-content p {
+    position: relative;
+    max-width: 680px;
+    margin: 1rem auto 3rem;
+    line-height: 1.6;
 }
 
 #section2-content {
@@ -158,21 +184,22 @@ header{
     margin-left: auto;
     margin-right: auto;
     width: 100%;
-    :after, :before{
+    /* :after, :before{
         box-sizing: border-box;
         border: 0 solid #e5e7eb;
-    }
+    } */
 }
 
 #speakers {
-    display: grid;
-    overflow: hidden;
-    width: 100%;
+    /* display: grid;
+    overflow: hidden; */
+    max-width: 1550px;
+    margin: 0 auto;
     position: relative;
 }
 
-#speakers button {
-    transition: all 0.3s ease;
+.seta {
+    /* transition: all 0.3s ease;
     padding: 0.5rem 1rem;
     position: absolute;
     background-color: white;
@@ -190,32 +217,175 @@ header{
     line-height: inherit;
     letter-spacing: inherit;
     color: inherit;
-    margin: 0;
+    margin: 0; */
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    font-size: 1.6rem;
+    cursor: pointer;
+}
 
+#seta-anterior {
+    left: 0.5rem;
+}
+
+#seta-proximo {
+    right: 0.5rem;
+}
+
+#btn-speakers {
+    display: inline-block;
+    margin-top: 4rem;
+    background: #050538;
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 #speakers-container {
-    scrollbar-width: none;
-    overflow-x: auto;
-    cursor: grab;
     display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    /* cursor: grab; */
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 1rem 0;
+    scrollbar-width: none;
+    text-align: left;
 }
 
-#speakers-container article {
-    position: relative;
+#speakers-container::-webkit-scrollbar {
+    display: none;
+}
+
+#speakers-container {
+    anchor-name: --pista;
+}
+
+/* as duas setas */
+#speakers-container::scroll-button(*) {
+    position: absolute;
+    position-anchor: --pista;
+    top: anchor(center);
+    translate: 0 -50%;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+
+#speakers-container::scroll-button(left) {
+    content: "‹" / "Anterior";
+    left: calc(anchor(left) + 8px);
+}
+
+#speakers-container::scroll-button(right) {
+    content: "›" / "Seguinte";
+    right: calc(anchor(right) + 8px);
+}
+
+#speakers-container::scroll-button(*):disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.speaker {
+    /* position: relative;
     scroll-snap-align: center;
     flex-shrink: 0;
     border-radius: 0.5rem;
-    border: 1px solid blue;
+    border: 1px solid blue; */
+    flex: 0 0 300px;
+    min-height: 420px;
+    scroll-snap-align: start;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(10, 10, 60, 0.06);
+    padding: 2rem 2rem 0;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
 }
+
+.speaker h4 {
+    text-align: left;
+    font-size: 1.5rem;
+    margin: 0;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.speaker-cargo {
+    text-align: left;
+    margin: 0.8rem 0 0.4rem;
+    font-size: 1rem;
+    color: #55556e;
+}
+
+.speaker-empresa {
+    text-align: left;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #6b6b80;
+}
+
+.container-image {
+    position: relative;
+    margin-top: auto;
+    margin-bottom: 30px;
+    width: 150px;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+/* .container-image::before{
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: -30px;
+    width: 200px;
+    height: auto;
+    background: #050538;
+    border-radius: 60% 40% 50% 50% / 50% 50% 50% 50%;
+    transform: rotate(15deg);
+    z-index: 0;
+} */
+
+.container-image img{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 999px;
+    border: 4px solid blue;
+    background: white;
+}
+
+
 
 div{
     display: block;
 }
-<<<<<<< HEAD
+/* <<<<<<< HEAD
 =======
 
-#section3
+#section3 */
 
 .event {
     text-align: center;
@@ -261,7 +431,7 @@ div{
 .Workshops {
     background-image: url(imagens/imagem_3-section_Workshops.png);
 }
-.Company Presentations {
+.Company_Presentations {
     background-image: url(imagens/imagem_3-section_Company-Presentations.png);
 }
 .Giveaways {
@@ -274,19 +444,19 @@ div{
     align-items: start;
     background-color: rgb(243, 245, 252);
 }
-.about-us {
-    width: 50%;
-    height: 100%;
-    object-fit: cover;
-    padding: 40px;
-    border-radius: 10px;
-}
 #section4 h1 {
     width: 50%;
     text-align: center;
     color: black;
     font-size: 36px;
     font-family: Arial, sans-serif;
+}
+.about-us {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    padding: 40px;
+    border-radius: 10px;
 }
 .about-content {
     display: flex;
@@ -371,6 +541,9 @@ div{
     #sectionconteodo1 {
         padding: 4rem 16%;
     }
+    #about-us {
+        flex-direction: row;
+    }
     #section2 {
         /* padding-top: 7.5rem;
         padding-bottom: 7.5rem; */
@@ -380,4 +553,4 @@ div{
         margin: 0 auto;
     }
 }
->>>>>>> ed1ea906327ce03f013a2676775058e449bb1ef0
+/* >>>>>>> ed1ea906327ce03f013a2676775058e449bb1ef0 */
