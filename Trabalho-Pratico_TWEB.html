@@ -8,7 +8,7 @@
 <body>
     <header>
         <div id="header-content">
-            <a href="" id="logo">SINFO</a>
+            <a href="" id="logo"><img src="/imagens/sinfo-logo.svg" alt=""></a>
             <nav>
                 <a href="">SPEAKERS</a>
                 <a href="">SPONSORS</a>
@@ -25,11 +25,11 @@
                 <source src="videos/after-movie.mp4" type="video/mp4">
                 <source src="videos/after-movie.webm" type="video/webm">
             </video>
-            <div id="1sectionconteodo">
-                <p>15-19 FEBRUARY 2027 · LISBON</p>
+            <div id="sectionconteodo1">
+                <p class="badge">15-19 FEBRUARY 2027 · LISBON</p>
                 <h1>The Biggest Free Tech Conference in Portugal</h1>
                 <p>SINFO is Portugal's largest free technology event that brings students, professionals, and global experts together for a week of inspiring talks, hands-on wokshops, and networking at Técnico Innovation Center in Lisbon. You heard it right: completely free.</p>
-                <div>Explore the Program ></div>
+                <a href="#schedule" class="btn-program">Explore the Program ></a>
                 <div id="section1-stats">
                     <article>
                         <p>ATTENDEES</p>
@@ -51,8 +51,10 @@
             </div>
         </section>
         <div id="section2">
-            <h1>Meet the Speakers</h1>
-            <p>Discover the visionaries joining us for this edition.</p>
+            <div id="section2-content">
+                <h1>Meet the Speakers</h1>
+                <p>Discover the visionaries joining us for this edition.</p>
+            </div>
             <div id="speakers">
                 <article>
                     <h4>Alessandro Gianola</h4>
@@ -95,8 +97,8 @@
                     <p>Cohere</p>
                 </article>
             </div>
-            <a href="">Previous speakers</a>
-            <a href="">Current speakers</a>
+            <a href="#" id="btn-speakers">Previous speakers</a>
+            <!-- <a href="">Current speakers</a> -->
         </div>
         <div id="section3">
             <h1>The Event</h1>
@@ -124,6 +126,7 @@
     </div>
 </div>  
         <div id="section4">
+            <img src="/imagens/imagem_AboutUs.png" id="about-us" alt="About Us">
             <h1>About Us</h1>
             <div class="about-content">
                 <div class="about-text">
@@ -141,17 +144,43 @@
         <div id="section5">
             <h1>Sponsors & Partners</h1>
             <p>Companies and organizations that help keep Portugal's biggest tech conference completely free for thousands of attendees.</p>
-            <div>
+            <div class="sponsors-grid">
+                    <div class="sponsor-card">
+                <div class="sponsor-text">
                 <h3>Become a Sponsor</h3>
                 <p>SINFO isn't just a tech event, it's a prime networking hub! Showcase your company, connect directly with students and tech professionals, and present your tech challenges.</p>
                 <a href="mailto:sponsor@sinfo.org">sponsor@sinfo.org</a>
             </div>
-            <div>
+            <div class="sponsor-logos">
+                <img src="imagens/imagem_axians.svg" alt="Axians">
+                <img src="imagens/imagem_cloudflare.svg" alt="Cloudflare">
+                <img src="imagens/imagem_dremio.webp" alt="Dremio">
+                <img src="imagens/imagem_freiheit.svg" alt="Freiheit">
+                <img src="imagens/imagem_premium-minds.svg" alt="Premium Minds">
+                <img src="imagens/imagem_single-store.svg" alt="Single Store">
+                <img src="imagens/imagem_sky.svg" alt="Sky">
+                <img src="imagens/imagem_start-campus.svg" alt="Star Campus">
+
+            </div>
+        </div>    
+        <div class="sponsor-card">
+            <div class="sponsor-text">
                 <h3>Become a Partner</h3>
                 <p>Gain visibility among 5,000+ attendees, showcase your brand, and connect with top talent. Let's discuss how we can create a partnership that works for you.</p>
                 <a href="mailto:partner@sinfo.org">partner@sinfo.org</a>
             </div>
-        </div>
+            <div class="sponsor-logos">
+                <img src="imagens/imagem_american-corner.webp" alt="American Corner">
+                <img src="imagens/imagem_cnn.webp" alt="CNN Portugal">
+                <img src="imagens/imagem_corsair.webp" alt="Corsair">
+                <img src="imagens/imagem_ducky.webp" alt="Ducky">
+                <img src="imagens/imagem_elgato.svg" alt="Elgato">
+                <img src="imagens/imagem_noblechairs.webp" alt="Noblechairs">
+                <img src="imagens/imagem_oracle.svg" alt="Oracle">
+                <img src="imagens/imagem_the-next-big-idea.webp" alt="The Next Big Idea">
+            </div>
+        </div> 
+        </div>   
         <div id="section6">
             <h1>Frequently Asked Questions</h1>
             <p>If you can't find an answer that you're looking for, feel free to drop us a line.</p>
