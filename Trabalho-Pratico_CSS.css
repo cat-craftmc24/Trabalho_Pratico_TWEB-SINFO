@@ -12,6 +12,10 @@
     width: auto;
 }
 
+a {
+    color: inherit;
+    text-decoration: inherit;
+}
 
 body{
     /* display: flex; */
@@ -576,6 +580,9 @@ div{
     position: relative;
     order: 1;
 }
+#about-img-container img {
+    object-fit: contain;
+}
 #about-us {
     position: absolute;
     height: 100%;
@@ -970,6 +977,71 @@ div{
     overflow: hidden;
 }
 
+footer {
+    color: white;
+    background-color: #050538;
+}
+
+#footer-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    gap: 2rem;
+    align-items: flex-start;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+#footer-logo {
+    align-items: flex-start;
+    flex-direction: column;
+    display: none;
+    width: 12rem;
+    justify-content: center;
+    align-items: center;
+}
+
+#footer-logo img {
+    color: transparent;
+    object-fit: contain;
+    width: 250px;
+    height: auto;
+}
+
+#footer-lista {
+    justify-content: flex-end;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: 56rem;
+    width: 100%;
+}
+
+.footer-coluna {
+    text-align: left;
+}
+
+.footer-coluna h4 {
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-coluna ul {
+    font-size: 1rem;
+    line-height: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 @media (min-width: 768px) {
     #logo img{
         height: 2rem;
@@ -1187,6 +1259,12 @@ div{
         padding-left: 1.25rem;
         padding-right: 1.25rem;
     }
+    #footer-container {
+        max-width: 765px;
+    }
+    #footer-lista {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
 @media (min-width: 1024px) {
@@ -1319,5 +1397,19 @@ div{
     .pergunta div {
         padding-left: 1.5rem;
         padding-right: 1.5rem;
+    }
+    #footer-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+        max-width: 1024px;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    #footer-logo {
+        display: flex;
+        grid-column: span 3 / span 3;
+        width: 16rem;
+    }
+    #footer-lista {
+        grid-column: span 9/ span 9;
     }
 }
