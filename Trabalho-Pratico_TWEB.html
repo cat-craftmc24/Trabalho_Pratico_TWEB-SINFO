@@ -9,14 +9,25 @@
     <header>
         <div id="header-content">
             <a href="" id="logo"><img src="/imagens/sinfo-logo.svg" alt=""></a>
-            <nav>
-                <a href="">SPEAKERS</a>
-                <a href="">SPONSORS</a>
-                <a href="">PARTNERS</a>
+            <nav id="nav-bar">
+                <a href="#section2">SPEAKERS</a>
+                <a href="#become-sponsor">SPONSORS</a>
+                <a href="#become-partner">PARTNERS</a>
                 <a href="">SCHEDULE</a>
                 <a href="">TEAM</a>
-                <a href="">Go to App</a>
+                <a href="" class="goApp">Go to App</a>
             </nav>
+            <details>
+                <summary>☰ Menu</summary>
+                <nav id="menu-hamburger">
+                    <a href="#section2">SPEAKERS</a>
+                    <a href="#become-sponsor">SPONSORS</a>
+                    <a href="#become-partner">PARTNERS</a>
+                    <a href="">SCHEDULE</a>
+                    <a href="">TEAM</a>
+                    <a href="" class="goApp">Go to App</a>
+                </nav>
+            </details>
         </div>
     </header>
     <main>
@@ -56,217 +67,233 @@
                 <p>Discover the visionaries joining us for this edition.</p>
             </div>
             <div id="speakers">
-                <article>
-                    <h4>Alessandro Gianola</h4>
-                    <p>Assistant Professor</p>
-                    <p>Instituto Superior Técnico</p>
-                </article>
-                <article>
-                    <h4>Amit Vadi</h4>
-                    <p>Head of Community, Developer Experience</p>
-                    <p>Google DeepMind</p>
-                </article>
-                <article>
-                    <h4>Ana Santos Almeida, PhD</h4>
-                    <p>Principal Investigator</p>
-                    <p>Microbiome in Health and Disease Translation Lab, GIMM</p>
-                </article>
-                <article>
-                    <h4>Ana Teresa Freitas</h4>
-                    <p>President</p>
-                    <p>DEI</p>
-                </article>
-                <article>
-                    <h4>Carlos Moreira Antunes</h4>
-                    <p>Legal Team Lead | Legal and Policy Adviser</p>
-                    <p>CNCS</p>
-                </article>
-                <article>
-                    <h4>Cecília Rodrigues</h4>
-                    <p>Vice-Rector</p>
-                    <p>University of Lisbon</p>
-                </article>
-                <article>
-                    <h4>Daniel Roe</h4>
-                    <p>Nuxt Product Lead</p>
-                    <p>Vercel</p>
-                </article>
-                <article>
-                    <h4>Diana Abagyan</h4>
-                    <p>Member of Technical Staff</p>
-                    <p>Cohere</p>
-                </article>
+                <button aria-label="Anterior" id="seta-anterior" class="seta">&lt;</button>
+                <div id="speakers-container">
+                    <article class="speaker">
+                        <h4>Alessandro Gianola</h4>
+                        <p class="speaker-cargo">Assistant Professor</p>
+                        <p>Instituto Superior Técnico</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Alessandro-Gionola.png" id="alessandro-gianola" alt="Alessandro Gianola" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Amit Vadi</h4>
+                        <p class="speaker-cargo">Head of Community, Developer Experience</p>
+                        <p class="speaker-empresa  ">Google DeepMind</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Amit-Vadi.png" id="amit-vadi" alt="Amit Vadi" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Ana Santos Almeida, PhD</h4>
+                        <p class="speaker-cargo">Principal Investigator</p>
+                        <p class="speaker-empresa">Microbiome in Health and Disease Translation Lab, GIMM</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Ana-Santos-Almeida.png" id="ana-santos-almeida" alt="Ana Santos Almeida" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Ana Teresa Freitas</h4>
+                        <p class="speaker-cargo">President</p>
+                        <p class="speaker-empresa">DEI</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Ana-Teresa-Freitas.png" id="ana-teresa-freitas" alt="Ana Teresa Freitas" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Carlos Moreira Antunes</h4>
+                        <p class="speaker-cargo">Legal Team Lead | Legal and Policy Adviser</p>
+                        <p class="speaker-empresa">CNCS</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Carlos-Moreira-Antunes.png" id="carlos-moreira-antunes" alt="Carlos Moreira Antunes" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Cecília Rodrigues</h4>
+                        <p class="speaker-cargo">Vice-Rector</p>
+                        <p class="speaker-empresa">University of Lisbon</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Cecilia-Rodrigues.png" id="cecília-rodrigues" alt="Cecília Rodrigues" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Daniel Roe</h4>
+                        <p class="speaker-cargo">Nuxt Product Lead</p>
+                        <p class="speaker-empresa">Vercel</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Daniel-Roe.png" id="daniel-roe" alt="Daniel Roe" class="speaker-image">
+                        </div>
+                    </article>
+                    <article class="speaker">
+                        <h4>Diana Abagyan</h4>
+                        <p class="speaker-cargo">Member of Technical Staff</p>
+                        <p class="speaker-empresa">Cohere</p>
+                        <div class="container-image">
+                            <img src="/imagens/imagem_speakers_Dania-Abagyan.png" id="diana-abagyan" alt="Diana Abagyan" class="speaker-image">
+                        </div>
+                    </article>
+                </div>
+                <button aria-label="Próximo" id="seta-proximo" class="seta">&gt;</button>
             </div>
             <a href="#" id="btn-speakers">Previous speakers</a>
             <!-- <a href="">Current speakers</a> -->
         </div>
         <div id="section3">
-            <h1>The Event</h1>
-            <p>Not sure why you should attend <span class="destaque">SINFO 34</span>? We'll give you six great reasons not to miss out:</p>
-            <div class="cartoes">
-            <div class="cartao speakers">
-                <h3>Speakers</h3>
-            </div>
-            <div class="cartao Panels">
-                <h3>Panels</h3>
-            </div>
-            <div class="cartao Networking">
-                <h3>Networking</h3>
-            </div>
-            <div class="cartao Workshops">
-                <h3>Workshops</h3>
-            </div>
-            <div class="cartao Company-Presentations">
-                <h3>Company Presentations</h3>
-            </div>
-            <div class="cartao Giveaways">
-                <h3>Giveaways</h3>
+            <div id="section3-content">
+                <h1>The Event</h1>
+                <p>Not sure why you should attend SINFO 34? We'll give you six great reasons not to miss out:</p>
+                <div class="cartao speakers"></div>
+                <div>
+                    <!-- <img src="/imagens/imagem_3-section_Speakers.png" id="speakers" alt="Speakers"> -->
+                    <h3>Speakers</h3>
+                </div>
+                <div class="cartao Panels"></div>
+                <div>
+                    <!-- <img src="/imagens/imagem_3-section_Panels.png" id="panels" alt="Panels"> -->
+                    <h3>Panels</h3>
+                </div>
+                <div class="cartao Networking"></div>
+                <div>
+                    <!-- <img src="/imagens/imagem_3-section_Networking.png" id="networking" alt="Networking"> -->
+                    <h3>Networking</h3>
+                </div>
+                <div class="cartao Workshops"></div>
+                <div>
+                    <!-- <img src="/imagens/imagem_3-section_Workshops.png" id="workshops" alt="Workshops"> -->
+                    <h3>Workshops</h3>
+                </div>
+                <div class="cartao Company_Presentations"></div>
+                <div>
+                    <!-- <img src="/imagens/imagem_3-section_Company-Presentations.png" id="company-presentations" alt="Company Presentations">   -->
+                    <h3>Company Presentations</h3>
+                </div>
+                <div class="cartao Giveaways"></div>
+                <div>
+                    <!-- <img src="/imagens/imagem_3-section_Giveaways.png" id="giveaways" alt="Giveaways"> -->
+                    <h3>Giveaways</h3>
+                </div>
             </div>
         </div>
-    </div>
-</div>  
         <div id="section4">
             <img src="/imagens/imagem_AboutUs.png" id="about-us" alt="About Us">
             <h1>About Us</h1>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>SINFO is a<strong> student-led nonprofit</strong> that organizes Portugal's <strong> free tech conference</strong>. Our mission is to connect students, professionals, and industry leaders around computer science and technology.</p>
-            <p>Each year, we host a<strong> week-long event</strong> at the <strong> Técnico Innovation Center</strong> in Lisbon. Attendees can enjoy international speakers, practical workshops, a job fair, and panel discussions on a range of topics, all <strong>100% free</strong>.</p>
-            <p>We're excited to welcome you to <strong> SINFO 34</strong>, taking place from <strong> to 19th of February 2027</strong>.</p>
+            <!-- <div></div> -->
+            <p class="p1">SINFO is a <span>student-led nonprofit</span> that organizes Portugal's <span>largest free tech conference</span>. Our mission is to connect students, professionals, and industry leaders around computer science and technology.</p>
+            <p>Each year, we host a week-long event at the <span>Técnico Innovation Center</span> in Lisbon. Attendees can enjoy international speakers, practical workshops, a job fair, and panel discussions on a range of topics, all <spam>100% free</spam>.</p>
+            <p>We're excited to welcome you to <span>SINFO 34</span>, taking place from <span>15th to 19th of February 2027</spn>.</p>
             <p>Come join us and be part of Portugal's tech community!</p>
             <a href="">Meet the Team</a>
-                </div>
-                <div class="about-image">
-                    <img src="imagens/imagem_AboutUs.png">
-                </div>
-            </div>  
-        </div>      
+        </div>
         <div id="section5">
             <h1>Sponsors & Partners</h1>
             <p>Companies and organizations that help keep Portugal's biggest tech conference completely free for thousands of attendees.</p>
-            <div class="sponsors-grid">
-                    <div class="sponsor-card">
-                <div class="sponsor-text">
+            <div>
                 <h3>Become a Sponsor</h3>
                 <p>SINFO isn't just a tech event, it's a prime networking hub! Showcase your company, connect directly with students and tech professionals, and present your tech challenges.</p>
                 <a href="mailto:sponsor@sinfo.org">sponsor@sinfo.org</a>
             </div>
-            <div class="sponsor-logos">
-                <img src="imagens/imagem_axians.svg" alt="Axians">
-                <img src="imagens/imagem_cloudflare.svg" alt="Cloudflare">
-                <img src="imagens/imagem_dremio.webp" alt="Dremio">
-                <img src="imagens/imagem_freiheit.svg" alt="Freiheit">
-                <img src="imagens/imagem_premium-minds.svg" alt="Premium Minds">
-                <img src="imagens/imagem_single-store.svg" alt="Single Store">
-                <img src="imagens/imagem_sky.svg" alt="Sky">
-                <img src="imagens/imagem_start-campus.svg" alt="Star Campus">
-
-            </div>
-        </div>    
-        <div class="sponsor-card">
-            <div class="sponsor-text">
+            <div>
                 <h3>Become a Partner</h3>
                 <p>Gain visibility among 5,000+ attendees, showcase your brand, and connect with top talent. Let's discuss how we can create a partnership that works for you.</p>
                 <a href="mailto:partner@sinfo.org">partner@sinfo.org</a>
             </div>
-            <div class="sponsor-logos">
-                <img src="imagens/imagem_american-corner.webp" alt="American Corner">
-                <img src="imagens/imagem_cnn.webp" alt="CNN Portugal">
-                <img src="imagens/imagem_corsair.webp" alt="Corsair">
-                <img src="imagens/imagem_ducky.webp" alt="Ducky">
-                <img src="imagens/imagem_elgato.svg" alt="Elgato">
-                <img src="imagens/imagem_noblechairs.webp" alt="Noblechairs">
-                <img src="imagens/imagem_oracle.svg" alt="Oracle">
-                <img src="imagens/imagem_the-next-big-idea.webp" alt="The Next Big Idea">
-            </div>
-        </div> 
-        </div>   
+        </div>
         <div id="section6">
-            <h1>Frequently Asked Questions</h1>
-            <p>If you can't find an answer that you're looking for, feel free to drop us a line.</p>
-            <div>
-                <button>Is SINFO really free?</button>
-                <div>
+            <div id="section6-container">
+                <h1>Frequently Asked Questions</h1>
+                <p>If you can't find an answer that you're looking for, feel free to drop us a line.</p>
+                <div class="pergunta">
+                    <button>Is SINFO really free?</button>
                     <div>
-                        <p>Yes! SINFO is and always will be completely free to attend. We believe in making knowledge accessible to everyone.</p>
+                        <div>
+                            <p>Yes! SINFO is and always will be completely free to attend. We believe in making knowledge accessible to everyone.</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div>
-                <button>Where does SINFO 34 take place?</button>
-                <div>
+                <div class="pergunta">
+                    <button>Where does SINFO 34 take place?</button>
                     <div>
-                        <p>Visit us at Técnico Innovation Center in Lisbon, from 15th to 19th of February 2027!</p>
+                        <div>
+                            <p>Visit us at Técnico Innovation Center in Lisbon, from 15th to 19th of February 2027!</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div>
-                <button>I'm not a student, can I still attend the event?</button>
-                <div>
+                <div class="pergunta">
+                    <button>I'm not a student, can I still attend the event?</button>
                     <div>
-                        <p>Absolutely! Although SINFO is organized by students, anyone curious about technology is welcome to drop by.</p>
+                        <div>
+                            <p>Absolutely! Although SINFO is organized by students, anyone curious about technology is welcome to drop by.</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div>
-                <button>How can my company become a sponsor?</button>
-                <div>
+                <div class="pergunta">
+                    <button>How can my company become a sponsor?</button>
                     <div>
-                        <p>We'd love to partner with you! Feel free to reach out to us at geral@sinfo.org and our team will be happy to share all the details.</p>
+                        <div>
+                            <p>We'd love to partner with you! Feel free to reach out to us at geral@sinfo.org and our team will be happy to share all the details.</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div>
-                <button>How can I join the SINFO team?</button>
-                <div>
+                <div class="pergunta">
+                    <button>How can I join the SINFO team?</button>
                     <div>
-                        <p>If you're a student and want to get involved in organizing the conference, send an email to rh@sinfo.org with your name, university, degree and year, and a short message on why you'd like to join.</p>
+                        <div>
+                            <p>If you're a student and want to get involved in organizing the conference, send an email to rh@sinfo.org with your name, university, degree and year, and a short message on why you'd like to join.</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div>
-                <button>How can I get in touch with the team?</button>
-                <div>
+                <div class="pergunta">
+                    <button>How can I get in touch with the team?</button>
                     <div>
-                        <p>You can reach us anytime at geral@sinfo.org or send us a message on social media!</p>
+                        <div>
+                            <p>You can reach us anytime at geral@sinfo.org or send us a message on social media!</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </main>
     <footer>
-        <div id="footer-event">
-            <h4>The Event</h4>
-            <ul>
-                <li><a href="">Speakers</a></li>
-                <li><a href="">Sponsors</a></li>
-                <li><a href="">Partners</a></li>
-                <li><a href="">Schedule</a></li>
-                <li><a href="">Our Team</a></li>
-            </ul>
-        </div>
-        <div id="footer-follow">
-            <h4>Follow Us</h4>
-            <ul>
-                <li><a href="">LinkedIn</a></li>
-                <li><a href="">Instagram</a></li>
-                <li><a href="">YouTube</a></li>
-                <li><a href="">TikTok</a></li>
-                <li><a href="">GitHub</a></li>
-            </ul>
-        </div>
-        <div id="footer-legal">
-            <h4>Legal</h4>
-            <ul>
-                <li><a href="">Privacy Policy</a></li>
-                <li><a href="">Code of Conduct</a></li>
-            </ul>
-        </div>
-        <div id="footer-venue">
-            <h4>Venue</h4>
-            <ul>
-                <li><a href="">Técnico Innovation Center Av. Duque de Ávila 417, 1000-135 Lisboa, Portugal</a></li>
-            </ul>
+        <div id="footer-container">
+            <div id="footer-logo">
+                <img src="/imagens/sinfo-logo.svg" alt="">
+            </div>
+            <div id="footer-lista">
+                <div class="footer-coluna">
+                    <h4>The Event</h4>
+                    <ul>
+                        <li><a href="">Speakers</a></li>
+                        <li><a href="">Sponsors</a></li>
+                        <li><a href="">Partners</a></li>
+                        <li><a href="">Schedule</a></li>
+                        <li><a href="">Our Team</a></li>
+                    </ul>
+                </div>
+                <div class="footer-coluna">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="">LinkedIn</a></li>
+                        <li><a href="">Instagram</a></li>
+                        <li><a href="">YouTube</a></li>
+                        <li><a href="">TikTok</a></li>
+                        <li><a href="">GitHub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-coluna">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="">Privacy Policy</a></li>
+                        <li><a href="">Code of Conduct</a></li>
+                    </ul>
+                </div>
+                <div class="footer-coluna">
+                    <h4>Venue</h4>
+                    <ul>
+                        <li><a href="">Técnico Innovation Center Av. Duque de Ávila 417, 1000-135 Lisboa, Portugal</a></li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </footer>
 </body>
