@@ -538,7 +538,8 @@ div{
 #about-us {
     width: 100%;
     max-width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
     display:block;
     border-radius: 24px;
 }
@@ -576,6 +577,7 @@ div{
     margin-bottom: 2rem;
 }
 #section5{
+    background-color:white;
     padding-top: 4rem;
     padding-bottom: 4rem;
     width: 100%;
@@ -612,21 +614,23 @@ div{
 }
 
 #become-sponsor {
-    padding: 1rem;
-    border-radius: .75rem;
+    background-color: white;
+    padding: 2.5rem 3rem;
+    border-radius: 1rem;
     overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
     margin-bottom: 2rem;
 }
 
 #become-sponsor-content {
-    gap: 1.5rem;
-    align-items: center;
     display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2rem;
+    align-items: center;
 }
 
 #become-sponsor-1parte {
-    padding-left: .5rem;
-    padding-right: .5rem;
+    padding: 0;
 }
 
 #become-sponsor-1parte h3 {
@@ -634,10 +638,12 @@ div{
     font-weight: 700;
     font-size: 1.5rem;
     line-height: 2rem;
-    margin-bottom: .75rem;
+    margin: 0 0 0.75rem;
 }
 
 #become-sponsor-1parte p {
+    padding:0;
+    text-align: left;
     margin-bottom: 1.25rem;
     font-size: 1rem;
     line-height: 1.25rem;
@@ -662,47 +668,55 @@ div{
     word-break: break-all;
     display: inline-block;
     text-decoration: inherit;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
 }
 
 #become-sponsor-2parte {
-    padding-top: 1rem;
-    padding-bottom: 1rem;
-    margin-left: -1rem;
-    margin-right: -1rem;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
 }
 
 #sponsors {
     user-select: none;
     width: 100%;
+    overflow: hidden;
+    margin: 20px 0;
 }
 
 #sponsors-carrosel {
-    height: 164px;
+    height: auto;
+    min-height: 164px;
     touch-action: pan-y;
     cursor: grab;
     overflow: hidden;
     position: relative;
     gap: 16px;
-    padding-top: 12px;
-    padding-bottom: 12px;
+    padding: 12px 0;
     will-change: auto;
     align-self: center;
     height: 100%;
     display: flex;
-    top: 0;
-    left: 0;
-    position: relative;
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    animation: deslizar 15s linear infinite;
 }
-
+@keyframes deslizar {
+    to {
+        transform: translateX(-50%);
+    }
+}
 .sponsors-logos {
     width: 200px;
     height: 140px;
     opacity: 1;
+    box-sizing: border-box;
     pointer-events: auto;
     border-radius: .5rem;
     justify-content: center;
     align-items: center;
-    flex-shrink: 0;
+    flex: 0 0 140px;
     display: flex;
     padding: .5rem;
     position: relative;
@@ -721,21 +735,25 @@ div{
 }
 
 #become-partner {
-    padding: 1rem;
-    border-radius: .75rem;
+    background-color: white;
+    padding: 2.5rem 3rem;
+    border-radius: 1rem;
     overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
     margin-bottom: 2rem;
 }
 
 #become-partner-content {
-    gap: 1.5rem;
+    gap: 2rem;
     align-items: center;
+    grid-template-columns: 1fr 1.15fr;
     display: grid;
 }
 
 #become-partner-2parte {
-    padding-left: .5rem;
-    padding-right: .5rem;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
 }
 
 #become-partner-2parte h3 {
@@ -751,6 +769,8 @@ div{
     font-size: 1rem;
     line-height: 1.25rem;
     color: rgb(55 65 81);
+    text-align: left;
+    padding: 0;
 }
 
 #email-partner {
