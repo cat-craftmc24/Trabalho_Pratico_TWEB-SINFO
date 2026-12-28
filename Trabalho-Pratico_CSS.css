@@ -890,7 +890,6 @@ div{
 }
 #section6{
     width: 100%;
-    max-width: 930px;
     background: #f1f4fc;
     margin: 0 auto;
     text-align: center;
@@ -899,6 +898,7 @@ div{
 }
 #section6-container {
     width: 100%;
+    max-width: 930px;
     margin: 0 auto;
     text-align: center;
 }
@@ -944,26 +944,19 @@ div{
 
 .pergunta summary::after {
     content: "⌄";
-<<<<<<< HEAD
+}
+.pergunta > div {
      margin-left: 1rem;
     color: #334155;
-=======
+}
+.pergunta > div p{
     color: #536174;
->>>>>>> 2e306226bca1c11813646590ef3dce8b8dd3cf32
 }
 
 .pergunta[open] summary::after {
     content: "⌃";
 }
 
-<<<<<<< HEAD
-.pergunta > div {
-  padding: 0 1.5rem 1rem;
-}
-.pergunta > div p {
-  margin: 0;
-  color: #334155;
-=======
 .resposta {
     padding: 0 1.5rem 1rem;
 }
@@ -1036,7 +1029,6 @@ div{
     background: white;
     color: #050538;
     border: 2px solid #050538;
->>>>>>> 2e306226bca1c11813646590ef3dce8b8dd3cf32
 }
 
 @media (min-width: 768px) {
