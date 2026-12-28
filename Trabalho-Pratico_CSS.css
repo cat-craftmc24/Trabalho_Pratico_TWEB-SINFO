@@ -452,27 +452,6 @@ div{
     padding-left: .5rem;
     padding-right: .5rem;
 }
-
-#section3-cartoes {
-    gap: 1rem;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-    display: grid;
-    text-align: center;
-}
-
-.event {
-    text-align: center;
-    padding: 30px;
-}
-.event h1 {
-    font-size: 36px;
-    margin-bottom: 12px;
-}
-.event p {
-    color: gray;
-    font-size: 18px;
-    margin-bottom: 35px;
-}
 .cartoes {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
