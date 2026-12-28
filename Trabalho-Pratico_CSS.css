@@ -503,6 +503,7 @@ div{
     width: 100%;
     gap: 1rem;
     box-sizing: border-box;
+    transition: transform 0.3s ease;
 }
 
 .cartao h3 {
@@ -517,6 +518,10 @@ div{
     inset: 0;
     /* position: absolute; */
     margin: 0;
+}
+.cartao:hover {
+    transform: scale(1.05);
+    filter: brightness(0.75);
 }
 
 .speakers {
