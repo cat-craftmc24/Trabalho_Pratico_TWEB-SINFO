@@ -883,47 +883,71 @@ div{
     overflow: hidden;
     margin-bottom: 2rem;
 }
-
 #section6{
+    width: 100%;
+    max-width: 930px;
     background: #f1f4fc;
-    padding: 2rem 1rem;
+    margin: 0 auto;
     text-align: center;
+    box-sizing: border-box;
     
 }
-.pergunta {
-  margin-bottom: 1rem;
-  border-radius: 14px;
-  background-color: #f9fafc;
-  overflow: hidden;
+#section6-container {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
 }
 
+#section6-container h1{
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 0.5rem;
+}
+#section6-container > p {
+    color: #475569;
+    font-size: 1.05rem;
+    margin: 0 0 2rem;
+}
+.pergunta {
+    margin: 1rem auto;
+    border-radius: 14px;
+    background-color: #f9fafc;
+    overflow: hidden;
+    text-align: left;
+    width: 100%;
+}
 .pergunta summary {
-  padding: 1.25rem 1.5rem;
-  cursor: pointer;
-  font-weight: 600;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    padding: 1.25rem 1.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .pergunta summary::-webkit-details-marker {
-  display: none;
+    display: none;
 }
 
 .pergunta summary::after {
-  content: "⌄";
-  color: #536174;
+    content: "⌄";
+     margin-left: 1rem;
+    color: #334155;
 }
 
 .pergunta[open] summary::after {
   content: "⌃";
 }
 
-.resposta {
+.pergunta > div {
   padding: 0 1.5rem 1rem;
 }
-
+.pergunta > div p {
+  margin: 0;
+  color: #334155;
+}
 
 @media (min-width: 768px) {
     #logo img{
