@@ -100,10 +100,6 @@ main {
         inset: 0;
         z-index: -1;
     }
-    :after, :before {
-        box-sizing: border-box;
-        border: 0 solid #e5e7eb;
-    }
 }
 
 #section1 video {
@@ -117,44 +113,76 @@ main {
     z-index: -2;
 }
 
-#sectionconteudo1 {
-    position: absolute;
+#sectionconteodo1 {
+    position: relative;
     z-index: 10;
-    padding: 2rem;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     /* justify-content: center; */
-    align-items: flex-start;
     justify-content: space-between;
-    margin-left: 100%;
-    margin-right: 100%;
+    margin-left: auto;
+    margin-right: auto;
     top: 50px;
     margin: 0.3rem 0;
-    gap: 2rem;
-    padding: 3rem 6%;
-    max-width: 1400px;
+    /* gap: 2rem; */
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    max-width: 80rem;
     box-sizing: border-box;
+    width: 100%;
 }
 
 #sectionconteodo1 .badge {
+    justify-content: flex-start;
+    display: flex;
     background: white;
     color: #14134a;
     font-weight: 700;
     font-size: 14px;
-    padding: 8px 20px;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
     border-radius: 999px;
     max-width: fit-content;
+    margin-bottom: 1.5rem;
+    font-size: .75rem;
+    line-height: 1rem;
+    letter-spacing: .025em;
+    gap: .5rem;
+    align-items: center;
+}
+
+#sectionconteodo1 p {
+    margin-bottom: 2rem;
+    max-width: 42rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    
 }
 
 #sectionconteodo1 .btn-program {
     background: #14134a;
     color: white;
-    padding: 9px 20px;
     border-radius: 999px;
     font-weight: 700;
-    font-size: 15px;
     text-decoration: none;
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75rem;
+    letter-spacing: .025em;
+    font-size: .75rem;
+    line-height: 1rem;
+    padding-top: .25rem;
+    padding-bottom: .25rem;
+    align-items: center;
+    max-width: 10rem;
 }
 
 #section1-stats {
@@ -164,10 +192,7 @@ main {
     /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
     grid-template-columns: 1fr;
     gap: .75rem;
-    :after, :before{
-        box-sizing: border-box;
-        border: 0 solid #e5e7eb;
-    }
+    /* margin-top: 3rem; */
 }
 
 #section1-stats p {
@@ -1093,6 +1118,29 @@ footer {
     .about-text, .about-image {
         width: 100%;
     }
+    #sectionconteodo1 {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+    #sectionconteodo1 .badge {
+        margin-bottom: 2rem;
+        gap: .75rem;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+        font-size: 1rem;
+        line-height: 1.25rem;
+    }
+    #sectionconteodo1 p {
+        margin-bottom: 2.5rem;
+    }
+    #sectionconteodo1 .btn-program {
+        margin-bottom: 3.5rem;
+        gap: 1rem;
+        font-size: 1rem;
+        line-height: 1.25rem;
+        max-width: 15rem;
+        margin-left: .5rem;
+    }
     #section1-stats {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
@@ -1323,8 +1371,29 @@ footer {
     #nav-bar {
         /* display: block; */
     }
+    #sectionconteodo1 {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+    #sectionconteodo1 .badge {
+        margin-bottom: 2.5rem;
+    }
     .cartoes {
         grid-template-columns: repeat(3, 1fr);
+    }
+    #sectionconteodo1 {
+        padding: 4rem 16%;
+    }
+    #sectionconteodo1 p {
+        margin-bottom: 3rem;
+        font-size: 1.25rem;
+        line-height: 1.75rem;
+    }
+    #sectionconteodo1 .btn-program {
+        max-width: 17rem;
+        padding-left: 1rem;
+        font-size: 1.25rem;
+        line-height: 1.5rem;
     }
     #section1-stats {
         grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1332,9 +1401,6 @@ footer {
     }
     #section1-stats article {
         padding: 2rem;
-    }
-    #sectionconteodo1 {
-        padding: 4rem 16%;
     }
     #about-img-container {
         flex-direction: row;
