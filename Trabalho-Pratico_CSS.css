@@ -908,6 +908,9 @@ div{
   padding: 0 1.5rem 1rem;
 }
 
+#comprar-bilhetes {
+    color: black;
+}
 
 @media (min-width: 768px) {
     #logo img{
@@ -984,8 +987,8 @@ div{
         line-height: 2rem;
     }
     #section5 {
-    padding-top: 4rem;
-    padding-bottom: 4rem;
+        padding-top: 4rem;
+        padding-bottom: 4rem;
     }
     #section5-content {
         padding-left: 1.5rem;
@@ -1047,7 +1050,7 @@ div{
     #logo img{
         height: 2.5rem;
     }
-<<<<<<< HEAD
+/* <<<<<<< HEAD */
     #nav-bar {
         /* display: block; */
     }
@@ -1058,8 +1061,8 @@ div{
     #sectionconteodo1 .badge {
         margin-bottom: 2.5rem;
     }
-=======
->>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20
+/* =======
+>>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20 */
     .cartoes {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -1084,14 +1087,14 @@ div{
     #section1-stats article {
         padding: 2rem;
     }
-<<<<<<< HEAD
-    #about-img-container {
-=======
+/* <<<<<<< HEAD */
+    #about-img-container {}
+/* ======= */
     #sectionconteodo1 {
         padding: 4rem 16%;
     }
     #about-us {
->>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20
+/* >>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20 */
         flex-direction: row;
     }
     #section2 {
