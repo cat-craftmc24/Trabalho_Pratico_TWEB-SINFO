@@ -875,41 +875,107 @@ div{
     
 }
 .pergunta {
-  margin-bottom: 1rem;
-  border-radius: 14px;
-  background-color: #f9fafc;
-  overflow: hidden;
+    margin-bottom: 1rem;
+    border-radius: 14px;
+    background-color: #f9fafc;
+    overflow: hidden;
 }
 
 .pergunta summary {
-  padding: 1.25rem 1.5rem;
-  cursor: pointer;
-  font-weight: 600;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    padding: 1.25rem 1.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .pergunta summary::-webkit-details-marker {
-  display: none;
+    display: none;
 }
 
 .pergunta summary::after {
-  content: "⌄";
-  color: #536174;
+    content: "⌄";
+    color: #536174;
 }
 
 .pergunta[open] summary::after {
-  content: "⌃";
+    content: "⌃";
 }
 
 .resposta {
-  padding: 0 1.5rem 1rem;
+    padding: 0 1.5rem 1rem;
 }
 
 #comprar-bilhetes {
-    color: black;
+    padding: 4rem;
+    background-color: #f1f4fc;
+    color: #050538;
+}
+
+#comprar-bilhetes h1 {
+    margin: 0;
+    margin-bottom: .5rem;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#comprar-bilhetes form {
+    max-width: 48rem;
+    background-color: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(10, 10, 60, 0.06);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+.campos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.campos label {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.campos input, .campos select {
+    padding: .5rem;
+    border: 1px solid #0f0d54;
+    border-radius: 16px;
+    font: inherit;
+}
+
+#comprar-bilhetes button {
+    display: inline-block;
+    background: #050538;
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    align-items: flex-start;
+    border-color: transparent;
+    font-size: 1rem;
+    line-height: 1.25rem;
+}
+
+#btn-confirmar:disabled {
+    opacity: .4;
+    cursor: default;
+}
+
+#btn-cancelar {
+    background: white;
+    color: #050538;
+    border: 2px solid #050538;
 }
 
 @media (min-width: 768px) {
