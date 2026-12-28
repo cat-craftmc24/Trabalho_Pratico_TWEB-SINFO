@@ -890,7 +890,43 @@ div{
 }
 
 #section6{
+    background: #f1f4fc;
+    padding: 2rem 1rem;
+    text-align: center;
+    
+}
+.pergunta {
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  background-color: #f9fafc;
+  overflow: hidden;
+}
 
+.pergunta summary {
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pergunta summary::-webkit-details-marker {
+  display: none;
+}
+
+.pergunta summary::after {
+  content: "⌄";
+  color: #536174;
+}
+
+.pergunta[open] summary::after {
+  content: "⌃";
+}
+
+.resposta {
+  padding: 0 1.5rem 1rem;
 }
 
 
