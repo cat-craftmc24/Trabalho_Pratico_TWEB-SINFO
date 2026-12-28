@@ -466,7 +466,7 @@ div{
 }
 .event h1 {
     font-size: 36px;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 .event p {
     color: gray;
@@ -475,10 +475,12 @@ div{
 }
 .cartoes {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 30px;
+    row-gap: 20px;
     max-width: 1000px;
     margin: auto;
+    width: 100%;
 }
 .cartao {
     height: 10rem;
@@ -500,6 +502,7 @@ div{
     flex-direction: column;
     width: 100%;
     gap: 1rem;
+    box-sizing: border-box;
 }
 
 .cartao h3 {
@@ -516,7 +519,7 @@ div{
     margin: 0;
 }
 
-.speakersection3 {
+.speakers {
     background-image: url(imagens/imagem_3-section_Speakers.png);
 }
 .Panels {
@@ -528,7 +531,7 @@ div{
 .Workshops {
     background-image: url(imagens/imagem_3-section_Workshops.png);
 }
-.Company_Presentations {
+.Company-Presentations {
     background-image: url(imagens/imagem_3-section_Company-Presentations.png);
 }
 .Giveaways {
