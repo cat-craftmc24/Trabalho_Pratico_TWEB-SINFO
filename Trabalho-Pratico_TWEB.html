@@ -74,7 +74,7 @@
                         <p class="speaker-cargo">Assistant Professor</p>
                         <p>Instituto Superior Técnico</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Alessandro-Gionola.png" id="alessandro-gianola" alt="Alessandro Gianola" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Alessandro-Gionola.png" id="alessandro-gianola" alt="Alessandro Gianola" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -82,7 +82,7 @@
                         <p class="speaker-cargo">Head of Community, Developer Experience</p>
                         <p class="speaker-empresa  ">Google DeepMind</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Amit-Vadi.png" id="amit-vadi" alt="Amit Vadi" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Amit-Vadi.png" id="amit-vadi" alt="Amit Vadi" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -90,7 +90,7 @@
                         <p class="speaker-cargo">Principal Investigator</p>
                         <p class="speaker-empresa">Microbiome in Health and Disease Translation Lab, GIMM</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Ana-Santos-Almeida.png" id="ana-santos-almeida" alt="Ana Santos Almeida" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Ana-Santos-Almeida.png" id="ana-santos-almeida" alt="Ana Santos Almeida" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -98,7 +98,7 @@
                         <p class="speaker-cargo">President</p>
                         <p class="speaker-empresa">DEI</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Ana-Teresa-Freitas.png" id="ana-teresa-freitas" alt="Ana Teresa Freitas" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Ana-Teresa-Freitas.png" id="ana-teresa-freitas" alt="Ana Teresa Freitas" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -106,7 +106,7 @@
                         <p class="speaker-cargo">Legal Team Lead | Legal and Policy Adviser</p>
                         <p class="speaker-empresa">CNCS</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Carlos-Moreira-Antunes.png" id="carlos-moreira-antunes" alt="Carlos Moreira Antunes" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Carlos-Moreira-Antunes.png" id="carlos-moreira-antunes" alt="Carlos Moreira Antunes" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -114,7 +114,7 @@
                         <p class="speaker-cargo">Vice-Rector</p>
                         <p class="speaker-empresa">University of Lisbon</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Cecilia-Rodrigues.png" id="cecília-rodrigues" alt="Cecília Rodrigues" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Cecilia-Rodrigues.png" id="cecília-rodrigues" alt="Cecília Rodrigues" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -122,7 +122,7 @@
                         <p class="speaker-cargo">Nuxt Product Lead</p>
                         <p class="speaker-empresa">Vercel</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Daniel-Roe.png" id="daniel-roe" alt="Daniel Roe" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Daniel-Roe.png" id="daniel-roe" alt="Daniel Roe" class="speaker-image">
                         </div>
                     </article>
                     <article class="speaker">
@@ -130,7 +130,7 @@
                         <p class="speaker-cargo">Member of Technical Staff</p>
                         <p class="speaker-empresa">Cohere</p>
                         <div class="container-image">
-                            <img src="/imagens/imagem_speakers_Dania-Abagyan.png" id="diana-abagyan" alt="Diana Abagyan" class="speaker-image">
+                            <img src="imagens/imagem_speakers_Dania-Abagyan.png" id="diana-abagyan" alt="Diana Abagyan" class="speaker-image">
                         </div>
                     </article>
                 </div>
@@ -178,6 +178,7 @@
                     <a class="button" href="">Meet the Team</a>
                 </div>
                 <img src="imagens/imagem_AboutUs.png" id="about-us" alt="About Us">
+            </div>
         </div>
         <div id="section5">
         <div id="section5-content">
@@ -291,6 +292,61 @@
                 </details>
             </div>
         </div>
+    <div id="comprar-bilhetes">
+        <h1>Comprar Bilhetes</h1>
+        <form id="form-bilhetes">
+            <div id="container-tbilhete" class="campos">
+                <label for="tipo-bilhete">Tipo de Bilhete</label>
+                <select id="tipo-bilhete">
+                    <option value="Geral">Geral</option>
+                    <option value="VIP">VIP</option>
+                </select>
+            </div>
+            <div id="container-nbilhete" class="campos">
+                <label for="num-bilhetes">Número de Bilhetes</label>
+                <input type="number" id="num-bilhetes" min="1" max="6" step="1" value="1">
+            </div>
+            <div id="container-dinicio" class="campos">
+                <label for="data-incio">Data de Início</label>
+                <input type="date" id="data-inicio" min="2027-03-15" max="2027-03-21">
+            </div>
+            <div id="container-dfim" class="campos">
+                <label for="data-fim">Data de Fim</label>
+                <input type="date" id="data-fim" min="2027-03-15" max="2027-03-21">
+            </div>
+            <div id="container-workshop" class="campos">
+                <label for="incluir-workshop">
+                    <input type="checkbox" id="incluir-workshop">Incluir Workshop
+                </label>
+            </div>
+            <div id="container-calcularpreco">
+                <button type="submit" id="btn-calcularpreco">Calcular Preço</button>
+            </div>
+        </form>
+        <div id="erros-bilhetes" class="erros" role="alert" hidden></div>
+        <div id="resultados-bilhetes"></div>
+        <div id="confirmacao-bilhetes" hidden>
+            <div class="botoes-confirmacao">
+                <button type="button" id="btn-confirmar">Confirmar</button>
+                <button type="button" id="btn-cancelar">Cancelar</button>
+            </div>
+            <form id="form-comprador" novalidate hidden>
+                <div id="container-nome" class="campos">
+                    <label for="nome-comprador">Nome</label>
+                    <input type="text" id="nome-comprador">
+                </div>
+                <div id="container-email" class="campos">
+                    <label for="email-comprador">Email</label>
+                    <input type="email" id="email-comprador">
+                </div>
+                <div id="container-concluir">
+                    <button type="submit" id="btn-concluir">Concluir Compra</button>
+                </div>
+            </form>
+            <div id="erros-comprador" role="alert" hidden></div>
+            <p id="mensagem-final" role="status" hidden></p>
+        </div>
+    </div>
     </main>
     <footer>
         <div id="footer-container">
