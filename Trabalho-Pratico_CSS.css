@@ -3,11 +3,12 @@
     align-items: center;
     display: flex;
     color: inherit;
-    text-decoration: inherit;
+    text-decoration: none;
+    gap: 1rem;
 }
 
 #logo img{
-    height: 2rem;
+    height: 2.5rem;
     width: auto;
 }
 
@@ -21,6 +22,13 @@
     text-decoration: none;
     font-size: 0.85rem;
     font-weight: 700;
+}
+#nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    position: relative;
+    transform: translateX(20px);
 }
 #header-content details {
     display: none;
@@ -47,11 +55,13 @@ header{
 
 #header-content{
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
-    max-width: 80rem;
+    max-width: 75rem;
     padding: 1.5rem 1rem;
     margin: auto;
+    box-sizing: border-box;
+    gap: 3rem;
 }
 
 main {
