@@ -38,11 +38,12 @@ a {
     position: relative;
     transform: translateX(20px);
 }
-#nav-links{
-    transition: transform 0.3s ease;
-} 
-#nav-links a:hover {
+#nav-bar {
+    transition: background-color 0.3s ease;
+}
+#nav-bar.scrolled {
     background-color: #050538;
+}
 }
 #header-content details {
     display: none;
