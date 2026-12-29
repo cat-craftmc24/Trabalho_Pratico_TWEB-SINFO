@@ -741,24 +741,23 @@ div{
 }
 
 #email-sponsor {
-    padding-top: .5rem;
-    padding-bottom: .5rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
-    background-color: hsla(0, 0%, 100%, .95);
+    padding: 1rem 2.25rem;
+    background-color: white;
     border-radius: 999px;
     display: inline-block;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
 #email-sponsor a {
     color: rgb(0 0 50);
     font-weight: 600;
-    font-size: 1rem;
-    line-height: 1.25rem;
-    word-break: break-all;
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+    word-break: none;
     display: inline-block;
     text-decoration: inherit;
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
 }
 
 #become-sponsor-2parte {
@@ -776,19 +775,19 @@ div{
 
 #sponsors-carrosel {
     height: auto;
-    min-height: 164px;
+    min-height: 235px;
     touch-action: pan-y;
     cursor: grab;
     overflow: hidden;
     position: relative;
-    gap: 16px;
-    padding: 12px 0;
+    gap: 24px;
+    padding: 20px 0;
     will-change: auto;
     align-self: center;
     height: 100%;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     width: max-content;
     animation: deslizar 15s linear infinite;
 }
@@ -799,23 +798,27 @@ div{
 }
 .sponsors-logos {
     width: 200px;
-    height: 140px;
+    height: 185px;
     opacity: 1;
     box-sizing: border-box;
     pointer-events: auto;
     border-radius: .5rem;
     justify-content: center;
     align-items: center;
-    flex: 0 0 140px;
+    flex: 0 0 265px;
     display: flex;
-    padding: .5rem;
+    padding: 20px;
     position: relative;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .sponsors-logos img {
+    display: block;
     width: 100%;
     height: 100%;
-    position: absolute;
+    position: static;
     left: 0;
     top: 0;
     right: 0;
@@ -864,20 +867,20 @@ div{
 }
 
 #email-partner {
-    padding-top: .5rem;
-    padding-bottom: .5rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
-    background-color: hsla(0, 0%, 100%, .95);
+    padding: 1rem 2.25rem;
+    background-color: white;
     border-radius: 999px;
     display: inline-block;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
 #email-partner a {
     color: rgb(0 0 50);
     font-weight: 600;
-    font-size: 1rem;
-    line-height: 1.25rem;
+    font-size: 1.25rem;
+    line-height: 1.5rem;
     word-break: break-all;
     display: inline-block;
     text-decoration: inherit;
