@@ -1074,6 +1074,13 @@ div{
     font: inherit;
 }
 
+.campo-checkbox {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-weight: 600;
+}
+
 #comprar-bilhetes button {
     justify-content: center;
     display: inline-block;
@@ -1101,8 +1108,120 @@ div{
 }
 
 .botoes-confirmacao {
-    margin: 1rem auto;
-    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem 0 1.5rem;
+}
+
+.erros {
+    max-width: 720px;
+    margin: 1.5rem auto 0;
+    background-color: #fdecec;
+    color: #9b1c1c;
+    border-radius: 8px;
+    padding: .5rem 1rem;
+}
+
+#mensagem-final {
+    max-width: 720px;
+    margin: 1.5rem auto 0;
+    background-color: #e7f6ec;
+    color: #050538;
+    border-radius: 8px;
+    padding: 1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+#resultados-bilhetes {
+    max-width: 720px;
+    margin: 2rem auto 0;
+    display: grid;
+    gap: 1.2rem;
+}
+
+.reultado-bloco {
+    background-color: white;
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 4px 20px rgba(10, 10, 60, 0.06);
+}
+
+.reultado-bloco h3 {
+    margin: 0 0 1rem;
+}
+
+.lista-sessoes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.lista-sessoes li {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    border-left: 4px solid #050538;
+    padding-left: 0.8rem;
+}
+
+.sessao-orador, .sessao-data {
+    color: #55556e;
+    font-size: 1rem;
+}
+
+.lista-bilhetes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.lista-bilhetes li {
+    background-color: #050538;
+    color: white;
+    border-radius: 999px;
+    padding: .5rem 1rem;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.total {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.link-detalhes {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #3b3bd1;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.detalhes {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e3e5f0;
+    color: #33334d;
+}
+
+.detalhes p {
+    margin: .4rem 0;
+}
+
+.detalhes-total {
+    font-weight: 700;
 }
 
 footer {
@@ -1310,6 +1429,12 @@ footer {
     }
     .botoes-confirmacao {
         margin: 1.5rem auto;
+    }
+    #comprar-bilhetes form {
+        grid-template-columns: 1fr 1fr;
+    }
+    .campo-checkbox, #comprar-bilhetes form #btn-confirmar{
+        grid-column: 1 / -1;
     }
     #footer-lista-container {
         grid-template-columns: repeat(4, minmax(0, 1fr));
