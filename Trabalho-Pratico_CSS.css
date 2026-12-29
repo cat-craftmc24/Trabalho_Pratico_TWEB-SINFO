@@ -1,4 +1,9 @@
 
+a {
+    color: inherit;
+    text-decoration: inherit;
+}
+
 #logo{
     align-items: center;
     display: flex;
@@ -16,6 +21,7 @@
     display: flex;
     align-items: center;
     gap: 2rem;
+    position: sticky;
 }
 #nav-bar a {
     color: white;
@@ -32,6 +38,10 @@
 }
 #header-content details {
     display: none;
+}
+
+#header-content {
+    position: fixed;
 }
 
 body{
@@ -1090,6 +1100,82 @@ div{
     border: 2px solid #050538;
 }
 
+.botoes-confirmacao {
+    margin: 1rem auto;
+    padding: 1rem 1.5rem;
+}
+
+footer {
+    color: white;
+    background-color: #050538;
+}
+
+#footer-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    gap: 2rem;
+    align-self: flex-start;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    display: grid;
+}
+
+#footer-logo {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 12rem;
+}
+
+#footer-logo img {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: transparent;
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+}
+
+#footer-lista {
+    justify-content: flex-end;
+    display: flex;
+}
+
+#footer-lista-container {
+    gap: 2rem;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    max-width: 56rem;
+    width: 100%;
+    display: grid;
+    margin-right: 2rem;
+}
+
+.footer-coluna {
+    text-align: left;
+}
+
+.footer-coluna h4 {
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.footer-coluna ul {
+    font-size: 1rem;
+    line-height: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 @media (min-width: 768px) {
     #logo img{
         height: 2rem;
@@ -1222,6 +1308,12 @@ div{
         border-radius: .75rem;
         padding: .75rem;
     }
+    .botoes-confirmacao {
+        margin: 1.5rem auto;
+    }
+    #footer-lista-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
 @media (min-width: 1024px) {
@@ -1323,5 +1415,21 @@ div{
     }
     .sponsors-logos {
         padding: 1rem;
+    }
+    .botoes-confirmacao {
+        margin: 2rem auto;
+    }
+    #footer-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    #footer-logo {
+        display: flex;
+        grid-column: span 3 / span 3;
+        width: 16rem;
+    }
+    #footer-lista {
+        grid-column: span 9 / span 9;
     }
 }
