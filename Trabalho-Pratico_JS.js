@@ -295,3 +295,60 @@ document.addEventListener("DOMContentLoaded", function () {
         formBilhetes.reset();
     });
 });
+
+const container = document.getElementById("speakers-container");
+const setaAnterior = document.getElementById("seta-anterior");
+const setaProximo = document.getElementById("seta-proximo");
+setaProximo.addEventListener("click", function() {
+    let limite = container.scrollWidth - container.clientWidth;
+    if (container.scrollLeft >= limite -5) {
+        container.scrollTo({
+            left:0,
+            behavior: "smooth"
+        });
+    } else {
+        container.scrollBy({
+            left: 292,
+            behavior: "smooth"
+        });
+    }
+});
+setaAnterior.addEventListener("click", function() {
+    let limite = container.scrollWidth - container.clientWidth;
+    if (container.scrollLeft <= 5) {
+        container.scrollTo({
+            left:limite,
+            behavior: "smooth"
+        });
+    } else {
+        container.scrollBy({
+            left: -292,
+            behavior: "smooth"
+        });
+    }
+});
+setInterval(function(){
+    let limite = container.scrollWidth - container.clientWidth;
+    if (container.scrollLeft >= limite -5) {
+        container.scrollTo({
+            left: 0,
+            behavior: "smooth"
+        });
+    } else {
+        container.scrollBy({
+            left: 292,
+            behavior: "smooth"
+        });
+    }
+}, 3000);
+
+container.addEventListener("mouseenter", function(){
+    setaAnterior.style.opacity = "1";
+    setaProximo.style.opacity = "1";
+});
+speakers.addEventListener("mouseleave", function(){
+    if (!setaAnterior.matches(":hover") && !setaProximo.matches(":hover")) {
+        setaAnterior.style.opacity = "0";
+        setaProximo.style.opacity = "0";
+    }
+});
