@@ -788,7 +788,7 @@ div{
     font-weight: 600;
     font-size: 1.25rem;
     line-height: 1.5rem;
-    word-break: none;
+    word-break: normal;
     display: inline-block;
     text-decoration: inherit;
 }
@@ -879,8 +879,6 @@ div{
 #become-partner-2parte {
     order: 2;
     padding: 0;
-    margin: 0;
-    min-width: 0;
 }
 
 #become-partner-2parte h3 {
@@ -917,7 +915,7 @@ div{
     font-size: 1.25rem;
     line-height: 1.5rem;
     word-break: normal;
-    display: inline-flex;
+    display: inline-block;
     text-decoration: inherit;
 }
 
