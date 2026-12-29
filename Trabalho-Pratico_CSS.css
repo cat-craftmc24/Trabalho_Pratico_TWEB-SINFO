@@ -976,6 +976,7 @@ div{
 }
 
 #comprar-bilhetes form {
+    margin: 1rem auto;
     max-width: 48rem;
     background-color: white;
     border-radius: 2rem;
@@ -1007,6 +1008,7 @@ div{
 }
 
 #comprar-bilhetes button {
+    justify-content: center;
     display: inline-block;
     background: #050538;
     color: white;
@@ -1014,7 +1016,7 @@ div{
     border-radius: 1rem;
     font-weight: 600;
     text-decoration: none;
-    align-items: flex-start;
+    align-items: center;
     border-color: transparent;
     font-size: 1rem;
     line-height: 1.25rem;
