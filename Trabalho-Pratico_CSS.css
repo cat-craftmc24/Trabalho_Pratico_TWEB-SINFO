@@ -38,6 +38,12 @@ a {
     position: relative;
     transform: translateX(20px);
 }
+#nav-links{
+    transition: transform 0.3s ease;
+} 
+#nav-links a:hover {
+    background-color: #050538;
+}
 #header-content details {
     display: none;
 }
@@ -224,6 +230,7 @@ main {
 }
 
 #section1-stats p {
+    text-align: left;
     font-size: 1rem;
     letter-spacing: 1px;
     color: #44445e;
@@ -233,6 +240,7 @@ main {
 }
 
 #section1-stats h2 {
+    text-align: left;
     margin: 0.5rem 0 0;
     font-size: 2rem;
     font-weight: 600;
