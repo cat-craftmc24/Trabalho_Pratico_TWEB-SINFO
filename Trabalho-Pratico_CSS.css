@@ -4,15 +4,15 @@ a {
     text-decoration: inherit;
 }
 
-#logo {
+#logo{
     align-items: center;
     display: flex;
     flex-shrink: 0;
     color: inherit;
     text-decoration: none;
-    gap: 1rem;
-    /* transform: translate(-138px, -5px); */
-    flex-shrink: 0;
+    gap: 0.75rem;
+    white-space: nowarp;
+    transform: translate(0px, -10px);
 }
 
 #logo img{
@@ -32,7 +32,7 @@ a {
 
 #nav-bar {
     background-color: transparent;
-    display: none;
+    display: flex;
     align-items: center;
     justify-content: space-between;
     width: 100%;
@@ -64,16 +64,14 @@ a {
     background-color: #050538;
 }
 #header-content details {
-    display: flex;
-    position: relative;
+    display: none;
+    position: fixed;
     top: 0;
     left: 0;
     right: 0;
     width: 100%;
     box-sizing: border-box;
     z-index: 1000;
-    justify-self: end;
-    color: white;
 }
 #nav-bar .goApp{
     display: inline-flex;
@@ -101,27 +99,23 @@ body{
 }
 
 header{
-    /*position: absolute;*/
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     z-index: 1000;
-/* <<<<<<< HEAD */
     background: #050538;
     padding-left: 1rem;
     padding-right: 1rem;
     margin-left: auto;
     margin-left: auto;
     width: 100%;
-/* ======= */
+
     background: transparent;
     transition: background-color 0.3s ease;
 }
-
 header.scrolled {
     background-color: #050538;
-/* >>>>>>> 6bbd21bd01fcffd4baade14c5d9d264121de0e5e */
 }
 
 #header-content{
@@ -130,7 +124,7 @@ header.scrolled {
     align-items: center;
     max-width: 75rem;
     /*padding: 1.5rem 1rem;*/
-    padding: 0.9rem 0.5rem;
+    padding: 1.5rem 0.5rem;
     margin: auto;
     box-sizing: border-box;
     gap: 1rem;
@@ -153,6 +147,14 @@ main {
     isolation: isolate;
     width: 100%;
     height: 100%;
+    /*&::before{
+        content: "";
+        position: absolute;
+        background: #0f0d549e;
+        inset: 0;
+        z-index: -1;
+    }
+    justify-content: flex-start;*/
 }
 #section1::before {
     content: " ";
@@ -182,15 +184,17 @@ main {
     /* justify-content: center; */
     justify-content: flex-start;
     margin: 0;
+    /* gap: 2rem; */
+    /*padding-top: 6rem;
+    padding-bottom: 6rem;
+    padding-left: 1rem;
+    padding-right: 1rem;*/
+    /*padding: 20rem 1rem 3rem 1.5rem;*/
     max-width: none;
     box-sizing: border-box;
     width: 100%;
-    /* transform: translate(-100px, 20px); */
-    padding-top: 6rem;
-    padding-bottom: 6rem;
-    padding-left: 2rem;
-    padding-right: 2rem;
-    align-items: start;
+    transform: translate(-100px, 20px);
+    
 }
 
 #sectionconteodo1 .badge {
@@ -212,7 +216,7 @@ main {
     letter-spacing: .025em;
     gap: .5rem;
     align-items: center;
-    /* transform: translate(-25px, 30px); */
+    transform: translate(-25px, 30px);
 }
 
 #sectionconteodo1 p {
@@ -221,7 +225,7 @@ main {
     font-size: 1rem;
     line-height: 1.5rem;
     color: #d1d5db;
-    /* transform: translate(-25px, -9px); */
+    transform: translate(-25px, -9px);
     
 }
 
@@ -242,17 +246,15 @@ main {
     font-size: 0.65rem;
     max-width: none;
     margin: 0%;
-    font-size: 1rem;
-    line-height: 1.25rem;
-    /* transform: translateX(-30px); */
+    transform: translateX(-30px);
 }
 
 #sectionconteodo1 h1{
-    font-size: 2rem;
+    font-size: 3.5rem;
     font-weight: 800;
-    line-height: 2.25rem;
-    max-width: 56rem;
-    margin-bottom: 1rem;
+    line-height: 1.1;
+    max-width: 48rem;
+    margin-bottom: 0.3rem;
     transform: translate(-25px, -9px);
 }
 .hero-buttons {
@@ -282,7 +284,7 @@ main {
     max-width: 85rem;
     display: grid;
     /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1rem;
     width: 100%;
     margin-top: auto;
@@ -333,6 +335,8 @@ main {
     color: #14134a;
 }
 
+
+
 #section2 {
     background-color: #f9fafb;
     display: block;
@@ -382,6 +386,25 @@ main {
 }
 
 .seta {
+    /* transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+    position: absolute;
+    background-color: white;
+    border-radius: 999px;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    text-transform: none;
+    font-family: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    font-size: 100%;
+    font-weight: inherit;
+    line-height: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    margin: 0; */
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -585,7 +608,7 @@ div{
 }
 .cartoes {
     display: grid;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 30px;
     row-gap: 20px;
     max-width: 1000px;
@@ -668,7 +691,7 @@ div{
 }
 .about-content {
     display: grid;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
     gap: 4rem;
     width: 100%;
@@ -1360,14 +1383,12 @@ footer {
     #nav-bar {
         display: flex;
     }
-    #header-content details {
-        display: none;
-    }
+    #header-content details {}
     #logo img{
         height: 2rem;
     }
     .about-content {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        flex-direction: column;
     }
     .about-text, .about-image {
         width: 100%;
@@ -1387,7 +1408,7 @@ footer {
     #sectionconteodo1 p {
         margin-bottom: 2.5rem;
     }
-    #sectionconteodo1 h1 {
+     #sectionconteodo1 h1 {
         margin-bottom: 1.25rem;
         font-size: 2.25rem;
         line-height: 2.5rem;
@@ -1429,7 +1450,7 @@ footer {
         line-height: 1.5rem;
         margin-bottom: 1.75rem;
     }
-    .cartoes {
+    #section3-cartoes {
         gap: 1.25rem;
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1532,11 +1553,6 @@ footer {
     }
     #sectionconteodo1 {
         padding: 4rem 16%;
-    }
-    #sectionconteodo1 h1 {
-        font-size: 3.75rem;
-        line-break: 1;
-        margin-bottom: 1.5rem;
     }
     #sectionconteodo1 p {
         margin-bottom: 3rem;
