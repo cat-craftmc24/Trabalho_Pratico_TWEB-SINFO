@@ -4,15 +4,15 @@ a {
     text-decoration: inherit;
 }
 
-#logo{
+#logo {
     align-items: center;
     display: flex;
     flex-shrink: 0;
     color: inherit;
     text-decoration: none;
-    gap: 0.75rem;
-    white-space: nowarp;
-    transform: translate(0px, -10px);
+    gap: 1rem;
+    transform: translate(-138px, -5px);
+    flex-shrink: 0;
 }
 
 #logo img{
@@ -25,6 +25,9 @@ a {
     font-size: 0.8rem;
     font-weight: 600;
     line-height: 1.4;
+    white-space: nowrap;
+    border-left: 1px solid white;
+    padding-left: 1rem;
 }
 
 #nav-bar {
@@ -96,17 +99,27 @@ body{
 }
 
 header{
+    /*position: absolute;*/
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     z-index: 1000;
+/* <<<<<<< HEAD */
     background: #050538;
     padding-left: 1rem;
     padding-right: 1rem;
     margin-left: auto;
     margin-left: auto;
     width: 100%;
+/* ======= */
+    background: transparent;
+    transition: background-color 0.3s ease;
+}
+
+header.scrolled {
+    background-color: #050538;
+/* >>>>>>> 6bbd21bd01fcffd4baade14c5d9d264121de0e5e */
 }
 
 #header-content{
@@ -115,7 +128,7 @@ header{
     align-items: center;
     max-width: 75rem;
     /*padding: 1.5rem 1rem;*/
-    padding: 1.5rem 0.5rem;
+    padding: 0.9rem 0.5rem;
     margin: auto;
     box-sizing: border-box;
     gap: 1rem;
@@ -1502,7 +1515,6 @@ footer {
     #logo img{
         height: 2.5rem;
     }
-/* <<<<<<< HEAD */
     #nav-bar {
         /* display: block; */
     }
@@ -1513,8 +1525,6 @@ footer {
     #sectionconteodo1 .badge {
         margin-bottom: 2.5rem;
     }
-/* =======
->>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20 */
     .cartoes {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -1544,14 +1554,12 @@ footer {
     #section1-stats article {
         padding: 2rem;
     }
-/* <<<<<<< HEAD */
     #about-img-container {}
 /* ======= */
     #sectionconteodo1 {
         padding: 4rem 16%;
     }
     #about-us {
-/* >>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20 */
         flex-direction: row;
     }
     #section2 {
