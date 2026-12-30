@@ -650,23 +650,27 @@ div{
     flex-direction: column;
     align-items: start;
     background-color: rgb(243, 245, 252);
+    padding: 4rem 1.5rem;
 }
 #section4 h1 {
     width: 100%;
     text-align: center;
-    color: black;
-    font-size: 36px;
+    color: #111827;
+    font-weight: 700;
+    font-size: 3.5rem;
     font-family: Arial;
 }
 .about-content {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
-    gap: 40px;
-    max-width: 1200px;
-    margin: 0 auto;
+    gap: 4rem;
+    width: 100%;
+    max-width: none;
+    margin: 0;
 }
 .about-text {
+    width: 100%;
     min-width: 0;
     padding: 0;
 }
@@ -677,6 +681,7 @@ div{
     object-fit: cover;
     display:block;
     border-radius: 24px;
+    box-shadow: 0 12px 32px rgba(17, 24, 39, 0.15);
 }
 .about-text p {
     color: rgb(92, 91, 91);
@@ -685,6 +690,7 @@ div{
     font-family: Arial, light;
     padding: 12px 0;
     font-size: 20px;
+    font-weight: 400;
     line-height: 1.5rem;
     margin-bottom: 0;
 }
@@ -703,13 +709,15 @@ div{
 .about-text a{
     font-family: Arial, SemiBold;
     font-weight: 600;
+    font-size: 1rem;
     text-decoration: none;
 }
 .about-text .button{
     display: inline-block;
-    padding: 12px 20px;
+    padding: 1.1rem 2.2rem;
     margin-top: 1rem;
     margin-bottom: 2rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 50, 0.25);
 }
 #section5{
     background-color:white;
