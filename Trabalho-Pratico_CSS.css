@@ -1511,7 +1511,6 @@ footer {
     #logo img{
         height: 2.5rem;
     }
-/* <<<<<<< HEAD */
     #nav-bar {
         /* display: block; */
     }
@@ -1522,8 +1521,6 @@ footer {
     #sectionconteodo1 .badge {
         margin-bottom: 2.5rem;
     }
-/* =======
->>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20 */
     .cartoes {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -1548,14 +1545,12 @@ footer {
     #section1-stats article {
         padding: 2rem;
     }
-/* <<<<<<< HEAD */
     #about-img-container {}
 /* ======= */
     #sectionconteodo1 {
         padding: 4rem 16%;
     }
     #about-us {
-/* >>>>>>> 16545a76c4f058d54421ef204e6e2a7005f4fc20 */
         flex-direction: row;
     }
     #section2 {
