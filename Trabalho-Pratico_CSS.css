@@ -45,15 +45,12 @@ a {
     align-items: center;
     gap: 1.5rem;
     position: relative;
-<<<<<<< HEAD
-    transform: translateX(20px);
-=======
     transform: translateX(-20px);
     transform: translateY(-50px);
 }
 #nav-bar.scrolled {
     background-color: #050538;
->>>>>>> b4273a093c26bd2dbbce76ed3d92af95586546bc
+
 }
 #header-content details {
     display: none;
@@ -156,7 +153,7 @@ main {
     display: flex;
     flex-direction: column;
     /* justify-content: center; */
-    justify-content: flex-start
+    justify-content: flex-start;
     margin: 0;
     /* gap: 2rem; */
     /*padding-top: 6rem;
