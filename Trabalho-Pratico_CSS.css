@@ -1310,11 +1310,11 @@ footer {
 }
 
 #footer-container {
-    padding: 3rem 1.5rem;
+    padding: 3rem 4rem;
     margin: 0 auto;
     width: 100%;
     max-width: 80rem;
-    gap: 4rem;
+    gap: 14rem;
     align-self: start;
     grid-template-columns: auto 1fr;
     display: grid;
@@ -1343,13 +1343,14 @@ footer {
 }
 
 #footer-lista-container {
-    gap: 2rem;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    max-width: 56rem;
-    width: 100%;
-    max-width: 56rem;
     display: grid;
-    margin-right: 0;
+    grid-template-columns: auto auto auto auto minmax(0, 14rem);
+    justify-content: start;
+    column-gap: 4rem;
+    row-gap: 1.5rem;
+    width: auto;
+    margin: 0;
+    padding-left: 0;
 }
 
 .footer-coluna {
