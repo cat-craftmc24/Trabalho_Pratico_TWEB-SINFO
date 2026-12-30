@@ -10,9 +10,15 @@ a {
     flex-shrink: 0;
     color: inherit;
     text-decoration: none;
+<<<<<<< HEAD
     gap: 0.75rem;
     white-space: nowarp;
     transform: translate(0px, -10px);
+=======
+    gap: 1rem;
+    transform: translate(-138px, -5px);
+    flex-shrink: 0;
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
 }
 
 #logo img{
@@ -110,7 +116,10 @@ header{
     margin-left: auto;
     margin-left: auto;
     width: 100%;
+<<<<<<< HEAD
 
+=======
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
     background: transparent;
     transition: background-color 0.3s ease;
 }
@@ -193,8 +202,17 @@ main {
     max-width: none;
     box-sizing: border-box;
     width: 100%;
+<<<<<<< HEAD
     transform: translate(-100px, 20px);
     
+=======
+    transform: translate(-100px, 20px); 
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    align-items: start;
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
 }
 
 #sectionconteodo1 .badge {
@@ -210,13 +228,17 @@ main {
     padding-right: 1rem;
     border-radius: 999px;
     max-width: fit-content;
-    margin-bottom: 0.5rem;
+    margin-bottom: 3.5rem;
     font-size: .75rem;
     line-height: 1rem;
     letter-spacing: .025em;
     gap: .5rem;
     align-items: center;
+<<<<<<< HEAD
     transform: translate(-25px, 30px);
+=======
+    transform: translate(-25px, 30px); 
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
 }
 
 #sectionconteodo1 p {
@@ -225,7 +247,11 @@ main {
     font-size: 1rem;
     line-height: 1.5rem;
     color: #d1d5db;
+<<<<<<< HEAD
     transform: translate(-25px, -9px);
+=======
+    transform: translate(-25px, -9px); 
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
     
 }
 
@@ -246,15 +272,27 @@ main {
     font-size: 0.65rem;
     max-width: none;
     margin: 0%;
+<<<<<<< HEAD
     transform: translateX(-30px);
+=======
+    font-size: 1rem;
+    line-height: 1.25rem;
+    transform: translateX(-30px); 
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
 }
 
 #sectionconteodo1 h1{
     font-size: 3.5rem;
     font-weight: 800;
+<<<<<<< HEAD
     line-height: 1.1;
     max-width: 48rem;
     margin-bottom: 0.3rem;
+=======
+    line-height: 2.25rem;
+    max-width: 56rem;
+    margin-bottom: 1.5rem;
+>>>>>>> 1e93cde68a37e6a63d110a3b7d218ea3af598b8c
     transform: translate(-25px, -9px);
 }
 .hero-buttons {
