@@ -10,6 +10,7 @@ a {
     color: inherit;
     text-decoration: none;
     gap: 1rem;
+    transform: translate(-138px, -20px);
 }
 
 #logo img{
@@ -17,18 +18,26 @@ a {
     width: auto;
 }
 
+#logo span {
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
 #nav-bar {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     width: 100%;
-    gap: 2rem;
+    gap: 1.5rem;
     position: sticky;
+    transition: background-color 0.3s ease;
 }
 #nav-bar a {
     color: white;
     text-decoration: none;
-    font-size: 0.85rem;
+    font-size: 0.95rem; 
     font-weight: 700;
 }
 #nav-links {
@@ -36,14 +45,18 @@ a {
     align-items: center;
     gap: 1.5rem;
     position: relative;
+<<<<<<< HEAD
     transform: translateX(20px);
+=======
+    transform: translateX(-20px);
+    transform: translateY(-50px);
+}
+#nav-bar.scrolled {
+    background-color: #050538;
+>>>>>>> b4273a093c26bd2dbbce76ed3d92af95586546bc
 }
 #header-content details {
     display: none;
-}
-
-#header-content {
-    position: fixed;
 }
 #nav-bar .goApp{
     display: inline-flex;
@@ -56,6 +69,8 @@ a {
     font-weight: 600;
     text-decoration: none;
     white-space: nowrap;
+    position: relative;
+    left: 148px;
 }
 
 body{
@@ -82,10 +97,11 @@ header{
     justify-content: flex-start;
     align-items: center;
     max-width: 75rem;
-    padding: 1.5rem 1rem;
+    /*padding: 1.5rem 1rem;*/
+    padding: 1.5rem 0.5rem;
     margin: auto;
     box-sizing: border-box;
-    gap: 3rem;
+    gap: 1rem;
 }
 
 main {
@@ -140,17 +156,19 @@ main {
     display: flex;
     flex-direction: column;
     /* justify-content: center; */
-    justify-content: space-between;
+    justify-content: flex-start
     margin: 0;
     /* gap: 2rem; */
     /*padding-top: 6rem;
     padding-bottom: 6rem;
     padding-left: 1rem;
     padding-right: 1rem;*/
-    padding: 8rem 1rem 3rem 1.5rem;
+    /*padding: 20rem 1rem 3rem 1.5rem;*/
     max-width: none;
     box-sizing: border-box;
     width: 100%;
+    transform: translate(-100px, 20px);
+    
 }
 
 #sectionconteodo1 .badge {
@@ -166,12 +184,13 @@ main {
     padding-right: 1rem;
     border-radius: 999px;
     max-width: fit-content;
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.5rem;
     font-size: .75rem;
     line-height: 1rem;
     letter-spacing: .025em;
     gap: .5rem;
     align-items: center;
+    transform: translate(-25px, 30px);
 }
 
 #sectionconteodo1 p {
@@ -179,6 +198,8 @@ main {
     max-width: 42rem;
     font-size: 1rem;
     line-height: 1.5rem;
+    color: #d1d5db;
+    transform: translate(-25px, -9px);
     
 }
 
@@ -188,27 +209,48 @@ main {
     border-radius: 999px;
     font-weight: 700;
     text-decoration: none;
-    margin-bottom: 3rem;
+    padding: 0.35rem 0.75rem;
+    /*margin-bottom: 3rem;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
     gap: .75rem;
-    letter-spacing: .025em;
-    font-size: .75rem;
-    line-height: 1rem;
-    padding-top: .25rem;
-    padding-bottom: .25rem;
-    align-items: center;
-    max-width: 10rem;
+    letter-spacing: .025em;*/
+    font-size: 0.65rem;
+    max-width: none;
+    margin: 0%;
+    transform: translateX(-30px);
 }
 
 #sectionconteodo1 h1{
-    font-size: 3rem;
-    font-weight: 700;
+    font-size: 3.5rem;
+    font-weight: 800;
     line-height: 1.1;
-    max-width: 55rem;
-    margin-bottom: 1.5rem;
+    max-width: 48rem;
+    margin-bottom: 0.3rem;
+    transform: translate(-25px, -9px);
+}
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.btn-faq {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transform: translateY(-30px);
+    margin-left: -0.5rem;
+}
+.btn-faq i {
+    width: 18px;
+    height: 18px;
+    color: white;
 }
 
 #section1-stats {
@@ -219,7 +261,7 @@ main {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1rem;
     width: 100%;
-    margin-top: 2rem;
+    margin-top: auto;
     /* margin-top: 3rem; */
 }
 
@@ -345,10 +387,12 @@ main {
     height: 48px;
     border: none;
     border-radius: 50%;
-    background: white;
+    background: rgba(255, 255, 255, 0.65);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
     font-size: 1.6rem;
     cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
 #seta-anterior {
@@ -358,8 +402,25 @@ main {
 #seta-proximo {
     right: 0.5rem;
 }
-
+.botoes-speakers {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 4rem;
+}
+ 
 #btn-speakers {
+    display: inline-block;
+    margin-top: 4rem;
+    background: #050538;
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    align-items: flex-start;
+}
+#btn-speakers2 {
     display: inline-block;
     margin-top: 4rem;
     background: #050538;
@@ -402,43 +463,6 @@ main {
 #speakers-container::-webkit-scrollbar {
     display: none;
 }
-
-#speakers-container {
-    anchor-name: --pista;
-    /* align-items: flex-start; */
-}
-
-/* as duas setas */
-#speakers-container::scroll-button(*) {
-    position: absolute;
-    position-anchor: --pista;
-    top: anchor(center);
-    translate: 0 -50%;
-    width: 48px;
-    height: 48px;
-    border: none;
-    border-radius: 50%;
-    background: white;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
-    font-size: 1.6rem;
-    cursor: pointer;
-}
-
-#speakers-container::scroll-button(left) {
-    content: "‹" / "Anterior";
-    left: calc(anchor(left) + 8px);
-}
-
-#speakers-container::scroll-button(right) {
-    content: "›" / "Seguinte";
-    right: calc(anchor(right) + 8px);
-}
-
-#speakers-container::scroll-button(*):disabled {
-    opacity: 0.3;
-    cursor: default;
-}
-
 .speaker h4 {
     text-align: left;
     font-size: 1.5rem;
