@@ -38,13 +38,6 @@ a {
     position: relative;
     transform: translateX(20px);
 }
-#nav-bar {
-    transition: background-color 0.3s ease;
-}
-#nav-bar.scrolled {
-    background-color: #050538;
-}
-}
 #header-content details {
     display: none;
 }
@@ -593,9 +586,13 @@ div{
     width: 100%;
     gap: 1rem;
     box-sizing: border-box;
-    transition: transform 0.3s ease;
+    animation: deslizar 15s linear infinite;
 }
-
+@keyframes deslizar {
+    to {
+        transform: translateX(-50%);
+    }
+}
 .cartao h3 {
     font-weight: 600;
     font-size: 1.25rem;
